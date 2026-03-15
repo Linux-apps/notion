@@ -1,0 +1,8 @@
+node_modules/
+
+# dist: ignorar todo excepto el .deb
+dist/*
+!dist/*.deb
+
+# logs
+npm-debug.log*
